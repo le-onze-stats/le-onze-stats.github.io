@@ -3465,6 +3465,17 @@
    },
    {
     "position": 11,
+    "club": 80,
+    "joues": 14,
+    "victoires": 4,
+    "nuls": 4,
+    "defaites": 6,
+    "buts_pour": 14,
+    "buts_contre": 14,
+    "points": 16
+   },
+   {
+    "position": 12,
     "club": 79,
     "joues": 14,
     "victoires": 4,
@@ -3473,17 +3484,6 @@
     "buts_pour": 14,
     "buts_contre": 24,
     "points": 16
-   },
-   {
-    "position": 12,
-    "club": 80,
-    "joues": 13,
-    "victoires": 4,
-    "nuls": 3,
-    "defaites": 6,
-    "buts_pour": 14,
-    "buts_contre": 14,
-    "points": 15
    },
    {
     "position": 13,
@@ -3531,6 +3531,17 @@
    },
    {
     "position": 17,
+    "club": 82,
+    "joues": 14,
+    "victoires": 3,
+    "nuls": 4,
+    "defaites": 7,
+    "buts_pour": 8,
+    "buts_contre": 21,
+    "points": 13
+   },
+   {
+    "position": 18,
     "club": 88,
     "joues": 14,
     "victoires": 2,
@@ -3538,17 +3549,6 @@
     "defaites": 6,
     "buts_pour": 18,
     "buts_contre": 25,
-    "points": 12
-   },
-   {
-    "position": 18,
-    "club": 82,
-    "joues": 13,
-    "victoires": 3,
-    "nuls": 3,
-    "defaites": 7,
-    "buts_pour": 8,
-    "buts_contre": 21,
     "points": 12
    },
    {
@@ -14346,6 +14346,17 @@
    },
    {
     "position": 4,
+    "club": 98,
+    "joues": 13,
+    "victoires": 9,
+    "nuls": 3,
+    "defaites": 1,
+    "buts_pour": 29,
+    "buts_contre": 14,
+    "points": 30
+   },
+   {
+    "position": 5,
     "club": 7397,
     "joues": 13,
     "victoires": 9,
@@ -14354,17 +14365,6 @@
     "buts_pour": 23,
     "buts_contre": 10,
     "points": 29
-   },
-   {
-    "position": 5,
-    "club": 98,
-    "joues": 12,
-    "victoires": 8,
-    "nuls": 3,
-    "defaites": 1,
-    "buts_pour": 28,
-    "buts_contre": 14,
-    "points": 27
    },
    {
     "position": 6,
@@ -14412,6 +14412,17 @@
    },
    {
     "position": 10,
+    "club": 102,
+    "joues": 13,
+    "victoires": 5,
+    "nuls": 3,
+    "defaites": 5,
+    "buts_pour": 23,
+    "buts_contre": 25,
+    "points": 18
+   },
+   {
+    "position": 11,
     "club": 107,
     "joues": 13,
     "victoires": 5,
@@ -14422,26 +14433,15 @@
     "points": 16
    },
    {
-    "position": 11,
+    "position": 12,
     "club": 104,
-    "joues": 12,
+    "joues": 13,
     "victoires": 5,
     "nuls": 1,
-    "defaites": 6,
+    "defaites": 7,
     "buts_pour": 10,
-    "buts_contre": 17,
+    "buts_contre": 18,
     "points": 16
-   },
-   {
-    "position": 12,
-    "club": 102,
-    "joues": 12,
-    "victoires": 4,
-    "nuls": 3,
-    "defaites": 5,
-    "buts_pour": 21,
-    "buts_contre": 24,
-    "points": 15
    },
    {
     "position": 13,
@@ -14468,12 +14468,12 @@
    {
     "position": 15,
     "club": 5890,
-    "joues": 12,
+    "joues": 13,
     "victoires": 3,
     "nuls": 1,
-    "defaites": 8,
-    "buts_pour": 12,
-    "buts_contre": 25,
+    "defaites": 9,
+    "buts_pour": 13,
+    "buts_contre": 27,
     "points": 10
    },
    {
@@ -14703,6 +14703,12 @@
       "nom": "Francesco Camarda",
       "poste": "Offence",
       "naissance": "2008-03-10",
+      "nationalite": "Italy"
+     },
+     {
+      "nom": "Fabio Pandolfi",
+      "poste": null,
+      "naissance": "2008-05-24",
       "nationalite": "Italy"
      },
      {
