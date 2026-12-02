@@ -3736,6 +3736,12 @@
       "nationalite": "Spain"
      },
      {
+      "nom": "Beñat Larrea",
+      "poste": null,
+      "naissance": "2006-02-12",
+      "nationalite": "Spain"
+     },
+     {
       "nom": "Christian Imga",
       "poste": null,
       "naissance": "2009-02-17",
@@ -6110,6 +6116,12 @@
       "poste": "Offence",
       "naissance": "2002-06-08",
       "nationalite": "Spain"
+     },
+     {
+      "nom": "Ibón Martínez",
+      "poste": null,
+      "naissance": null,
+      "nationalite": "Spain"
      }
     ]
    },
@@ -6283,6 +6295,12 @@
       "nom": "Adam",
       "poste": "Offence",
       "naissance": "2005-10-13",
+      "nationalite": "Spain"
+     },
+     {
+      "nom": "Mínguez",
+      "poste": null,
+      "naissance": null,
       "nationalite": "Spain"
      },
      {
@@ -7134,6 +7152,17 @@
    },
    {
     "position": 14,
+    "club": 1076,
+    "joues": 13,
+    "victoires": 5,
+    "nuls": 0,
+    "defaites": 8,
+    "buts_pour": 15,
+    "buts_contre": 24,
+    "points": 15
+   },
+   {
+    "position": 15,
     "club": 351,
     "joues": 12,
     "victoires": 3,
@@ -7144,25 +7173,14 @@
     "points": 12
    },
    {
-    "position": 15,
+    "position": 16,
     "club": 349,
-    "joues": 12,
+    "joues": 13,
     "victoires": 3,
     "nuls": 3,
-    "defaites": 6,
+    "defaites": 7,
     "buts_pour": 17,
-    "buts_contre": 24,
-    "points": 12
-   },
-   {
-    "position": 16,
-    "club": 1076,
-    "joues": 12,
-    "victoires": 4,
-    "nuls": 0,
-    "defaites": 8,
-    "buts_pour": 13,
-    "buts_contre": 24,
+    "buts_contre": 26,
     "points": 12
    },
    {
