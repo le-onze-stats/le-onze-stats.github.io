@@ -4582,6 +4582,18 @@
       "nationalite": "Nigeria"
      },
      {
+      "nom": "Bafode Gassama",
+      "poste": null,
+      "naissance": "2008-01-25",
+      "nationalite": "Spain"
+     },
+     {
+      "nom": "Mady",
+      "poste": null,
+      "naissance": "2007-01-01",
+      "nationalite": "Spain"
+     },
+     {
       "nom": "Ibra Danfakha",
       "poste": null,
       "naissance": "2008-12-11",
@@ -7086,6 +7098,17 @@
    },
    {
     "position": 8,
+    "club": 73,
+    "joues": 13,
+    "victoires": 5,
+    "nuls": 4,
+    "defaites": 4,
+    "buts_pour": 15,
+    "buts_contre": 12,
+    "points": 19
+   },
+   {
+    "position": 9,
     "club": 61,
     "joues": 13,
     "victoires": 6,
@@ -7096,7 +7119,7 @@
     "points": 19
    },
    {
-    "position": 9,
+    "position": 10,
     "club": 67,
     "joues": 13,
     "victoires": 5,
@@ -7107,7 +7130,7 @@
     "points": 19
    },
    {
-    "position": 10,
+    "position": 11,
     "club": 322,
     "joues": 13,
     "victoires": 4,
@@ -7115,17 +7138,6 @@
     "defaites": 3,
     "buts_pour": 17,
     "buts_contre": 14,
-    "points": 18
-   },
-   {
-    "position": 11,
-    "club": 73,
-    "joues": 12,
-    "victoires": 5,
-    "nuls": 3,
-    "defaites": 4,
-    "buts_pour": 14,
-    "buts_contre": 11,
     "points": 18
    },
    {
@@ -7174,6 +7186,17 @@
    },
    {
     "position": 16,
+    "club": 63,
+    "joues": 13,
+    "victoires": 2,
+    "nuls": 6,
+    "defaites": 5,
+    "buts_pour": 13,
+    "buts_contre": 16,
+    "points": 12
+   },
+   {
+    "position": 17,
     "club": 349,
     "joues": 13,
     "victoires": 3,
@@ -7182,17 +7205,6 @@
     "buts_pour": 17,
     "buts_contre": 26,
     "points": 12
-   },
-   {
-    "position": 17,
-    "club": 63,
-    "joues": 12,
-    "victoires": 2,
-    "nuls": 5,
-    "defaites": 5,
-    "buts_pour": 12,
-    "buts_contre": 15,
-    "points": 11
    },
    {
     "position": 18,
