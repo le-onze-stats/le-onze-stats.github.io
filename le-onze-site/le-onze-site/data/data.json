@@ -6,13 +6,13 @@
    {
     "position": 1,
     "club": 524,
-    "joues": 12,
-    "victoires": 9,
+    "joues": 13,
+    "victoires": 10,
     "nuls": 2,
     "defaites": 1,
-    "buts_pour": 27,
+    "buts_pour": 29,
     "buts_contre": 12,
-    "points": 29
+    "points": 32
    },
    {
     "position": 2,
@@ -105,12 +105,12 @@
    {
     "position": 10,
     "club": 511,
-    "joues": 12,
+    "joues": 13,
     "victoires": 4,
     "nuls": 5,
-    "defaites": 3,
+    "defaites": 4,
     "buts_pour": 19,
-    "buts_contre": 17,
+    "buts_contre": 19,
     "points": 17
    },
    {
@@ -3421,6 +3421,17 @@
    },
    {
     "position": 7,
+    "club": 263,
+    "joues": 15,
+    "victoires": 5,
+    "nuls": 5,
+    "defaites": 5,
+    "buts_pour": 22,
+    "buts_contre": 21,
+    "points": 20
+   },
+   {
+    "position": 8,
     "club": 5335,
     "joues": 14,
     "victoires": 6,
@@ -3431,7 +3442,7 @@
     "points": 20
    },
    {
-    "position": 8,
+    "position": 9,
     "club": 77,
     "joues": 13,
     "victoires": 5,
@@ -3439,17 +3450,6 @@
     "defaites": 4,
     "buts_pour": 19,
     "buts_contre": 15,
-    "points": 19
-   },
-   {
-    "position": 9,
-    "club": 263,
-    "joues": 14,
-    "victoires": 5,
-    "nuls": 4,
-    "defaites": 5,
-    "buts_pour": 20,
-    "buts_contre": 19,
     "points": 19
    },
    {
@@ -3466,13 +3466,13 @@
    {
     "position": 11,
     "club": 80,
-    "joues": 14,
+    "joues": 15,
     "victoires": 4,
-    "nuls": 4,
+    "nuls": 5,
     "defaites": 6,
-    "buts_pour": 14,
-    "buts_contre": 14,
-    "points": 16
+    "buts_pour": 16,
+    "buts_contre": 16,
+    "points": 17
    },
    {
     "position": 12,
@@ -5306,6 +5306,12 @@
       "poste": "Offence",
       "naissance": "2007-06-26",
       "nationalite": "Belgium"
+     },
+     {
+      "nom": "Aldiyar Nurgali",
+      "poste": null,
+      "naissance": "2008-03-11",
+      "nationalite": "Kazakhstan"
      }
     ]
    },
@@ -10789,6 +10795,17 @@
   "classement": [
    {
     "position": 1,
+    "club": 5,
+    "joues": 12,
+    "victoires": 7,
+    "nuls": 5,
+    "defaites": 0,
+    "buts_pour": 31,
+    "buts_contre": 10,
+    "points": 26
+   },
+   {
+    "position": 2,
     "club": 4,
     "joues": 11,
     "victoires": 7,
@@ -10797,17 +10814,6 @@
     "buts_pour": 18,
     "buts_contre": 9,
     "points": 24
-   },
-   {
-    "position": 2,
-    "club": 5,
-    "joues": 11,
-    "victoires": 6,
-    "nuls": 5,
-    "defaites": 0,
-    "buts_pour": 30,
-    "buts_contre": 10,
-    "points": 23
    },
    {
     "position": 3,
@@ -10900,12 +10906,12 @@
    {
     "position": 11,
     "club": 29,
-    "joues": 11,
+    "joues": 12,
     "victoires": 3,
     "nuls": 4,
-    "defaites": 4,
+    "defaites": 5,
     "buts_pour": 16,
-    "buts_contre": 16,
+    "buts_contre": 17,
     "points": 13
    },
    {
@@ -14355,12 +14361,12 @@
    {
     "position": 2,
     "club": 100,
-    "joues": 13,
+    "joues": 14,
     "victoires": 10,
     "nuls": 3,
-    "defaites": 0,
+    "defaites": 1,
     "buts_pour": 40,
-    "buts_contre": 11,
+    "buts_contre": 12,
     "points": 33
    },
    {
@@ -14409,6 +14415,17 @@
    },
    {
     "position": 7,
+    "club": 103,
+    "joues": 14,
+    "victoires": 6,
+    "nuls": 4,
+    "defaites": 4,
+    "buts_pour": 18,
+    "buts_contre": 15,
+    "points": 22
+   },
+   {
+    "position": 8,
     "club": 109,
     "joues": 13,
     "victoires": 6,
@@ -14419,7 +14436,7 @@
     "points": 21
    },
    {
-    "position": 8,
+    "position": 9,
     "club": 113,
     "joues": 13,
     "victoires": 5,
@@ -14427,17 +14444,6 @@
     "defaites": 4,
     "buts_pour": 19,
     "buts_contre": 14,
-    "points": 19
-   },
-   {
-    "position": 9,
-    "club": 103,
-    "joues": 13,
-    "victoires": 5,
-    "nuls": 4,
-    "defaites": 4,
-    "buts_pour": 17,
-    "buts_contre": 15,
     "points": 19
    },
    {
