@@ -3400,13 +3400,13 @@
    {
     "position": 5,
     "club": 559,
-    "joues": 14,
-    "victoires": 6,
+    "joues": 15,
+    "victoires": 7,
     "nuls": 4,
     "defaites": 4,
-    "buts_pour": 22,
-    "buts_contre": 22,
-    "points": 22
+    "buts_pour": 28,
+    "buts_contre": 23,
+    "points": 25
    },
    {
     "position": 6,
@@ -3565,12 +3565,12 @@
    {
     "position": 20,
     "club": 84,
-    "joues": 14,
+    "joues": 15,
     "victoires": 0,
     "nuls": 5,
-    "defaites": 9,
-    "buts_pour": 12,
-    "buts_contre": 28,
+    "defaites": 10,
+    "buts_pour": 13,
+    "buts_contre": 34,
     "points": 5
    }
   ],
@@ -11424,6 +11424,12 @@
       "nationalite": "Burkina Faso"
      },
      {
+      "nom": "Guela Doué",
+      "poste": "Defence",
+      "naissance": "2002-10-17",
+      "nationalite": "Ivory Coast"
+     },
+     {
       "nom": "Loïc Bade",
       "poste": "Defence",
       "naissance": "2000-04-11",
@@ -11436,6 +11442,12 @@
       "nationalite": "Spain"
      },
      {
+      "nom": "Nicolás Ezequiel Fernández",
+      "poste": "Defence",
+      "naissance": "2002-07-25",
+      "nationalite": "Argentina"
+     },
+     {
       "nom": "Jarell Quansah",
       "poste": "Defence",
       "naissance": "2003-01-29",
@@ -11445,6 +11457,12 @@
       "nom": "Tim Oermann",
       "poste": "Defence",
       "naissance": "2003-10-06",
+      "nationalite": "Germany"
+     },
+     {
+      "nom": "Ben Hawighorst",
+      "poste": "Defence",
+      "naissance": "2008-03-01",
       "nationalite": "Germany"
      },
      {
@@ -11472,10 +11490,10 @@
       "nationalite": "USA"
      },
      {
-      "nom": "Ignacio Fernández",
+      "nom": "Eliesse Ben Seghir",
       "poste": "Midfield",
-      "naissance": "2002-07-25",
-      "nationalite": "Argentina"
+      "naissance": "2005-02-16",
+      "nationalite": "Morocco"
      },
      {
       "nom": "Ibrahim Maza",
@@ -11490,10 +11508,10 @@
       "nationalite": "Germany"
      },
      {
-      "nom": "Naba Mensah",
+      "nom": "Kenan Doganay",
       "poste": "Midfield",
-      "naissance": "2007-05-08",
-      "nationalite": "Germany"
+      "naissance": "2009-01-22",
+      "nationalite": "France"
      },
      {
       "nom": "Patrik Schick",
@@ -11526,12 +11544,6 @@
       "nationalite": "Nigeria"
      },
      {
-      "nom": "Eliesse Ben Seghir",
-      "poste": "Offence",
-      "naissance": "2005-02-16",
-      "nationalite": "France"
-     },
-     {
       "nom": "Afonso Moreira",
       "poste": "Offence",
       "naissance": "2005-03-19",
@@ -11550,14 +11562,8 @@
       "nationalite": "Germany"
      },
      {
-      "nom": "Ndjicoura Bomba",
-      "poste": "Offence",
-      "naissance": "2008-03-12",
-      "nationalite": "Mali"
-     },
-     {
       "nom": "Dustin Buck",
-      "poste": null,
+      "poste": "Offence",
       "naissance": "2008-04-23",
       "nationalite": "Germany"
      }
@@ -14477,12 +14483,12 @@
    {
     "position": 12,
     "club": 104,
-    "joues": 13,
+    "joues": 14,
     "victoires": 5,
     "nuls": 1,
-    "defaites": 7,
-    "buts_pour": 10,
-    "buts_contre": 18,
+    "defaites": 8,
+    "buts_pour": 11,
+    "buts_contre": 21,
     "points": 16
    },
    {
@@ -14521,27 +14527,38 @@
    {
     "position": 16,
     "club": 99,
-    "joues": 13,
-    "victoires": 2,
+    "joues": 14,
+    "victoires": 3,
     "nuls": 3,
     "defaites": 8,
-    "buts_pour": 17,
-    "buts_contre": 29,
-    "points": 9
+    "buts_pour": 20,
+    "buts_contre": 30,
+    "points": 12
    },
    {
     "position": 17,
-    "club": 471,
-    "joues": 13,
-    "victoires": 2,
-    "nuls": 3,
-    "defaites": 8,
-    "buts_pour": 16,
-    "buts_contre": 31,
-    "points": 9
+    "club": 454,
+    "joues": 14,
+    "victoires": 3,
+    "nuls": 1,
+    "defaites": 10,
+    "buts_pour": 10,
+    "buts_contre": 26,
+    "points": 10
    },
    {
     "position": 18,
+    "club": 471,
+    "joues": 14,
+    "victoires": 2,
+    "nuls": 3,
+    "defaites": 9,
+    "buts_pour": 17,
+    "buts_contre": 33,
+    "points": 9
+   },
+   {
+    "position": 19,
     "club": 115,
     "joues": 14,
     "victoires": 2,
@@ -14552,7 +14569,7 @@
     "points": 9
    },
    {
-    "position": 19,
+    "position": 20,
     "club": 112,
     "joues": 14,
     "victoires": 2,
@@ -14561,17 +14578,6 @@
     "buts_pour": 10,
     "buts_contre": 26,
     "points": 8
-   },
-   {
-    "position": 20,
-    "club": 454,
-    "joues": 13,
-    "victoires": 2,
-    "nuls": 1,
-    "defaites": 10,
-    "buts_pour": 8,
-    "buts_contre": 25,
-    "points": 7
    }
   ],
   "clubs": [
@@ -14938,6 +14944,12 @@
       "poste": "Offence",
       "naissance": "2007-08-14",
       "nationalite": "Argentina"
+     },
+     {
+      "nom": "Robert-Daniel Corduneanu",
+      "poste": null,
+      "naissance": "2009-02-27",
+      "nationalite": "Romania"
      },
      {
       "nom": "Dennis Beldenti",
