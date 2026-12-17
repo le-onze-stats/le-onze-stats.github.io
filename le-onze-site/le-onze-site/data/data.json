@@ -6832,6 +6832,12 @@
       "nationalite": "Spain"
      },
      {
+      "nom": "Pablo García",
+      "poste": "Defence",
+      "naissance": "2000-06-05",
+      "nationalite": "Spain"
+     },
+     {
       "nom": "Álvaro Mantilla",
       "poste": "Defence",
       "naissance": "2000-05-09",
@@ -6920,12 +6926,6 @@
       "poste": "Offence",
       "naissance": "2001-09-05",
       "nationalite": "Georgia"
-     },
-     {
-      "nom": "Pablo García",
-      "poste": "Offence",
-      "naissance": "2000-06-05",
-      "nationalite": "Spain"
      },
      {
       "nom": "Arana",
