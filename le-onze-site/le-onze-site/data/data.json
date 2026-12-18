@@ -7183,7 +7183,7 @@
     "fondation": 1886,
     "stade": "Emirates Stadium",
     "couleurs": "Red / White",
-    "entraineur": "Mikel Arteta",
+    "entraineur": null,
     "effectif": [
      {
       "nom": "Kepa Arrizabalaga",
@@ -7328,12 +7328,6 @@
       "poste": "Offence",
       "naissance": "2009-12-31",
       "nationalite": "England"
-     },
-     {
-      "nom": "Maalik Hashi",
-      "poste": null,
-      "naissance": "2008-09-03",
-      "nationalite": "England"
      }
     ]
    },
@@ -7345,7 +7339,7 @@
     "fondation": 1872,
     "stade": "Villa Park",
     "couleurs": "Claret / Sky Blue",
-    "entraineur": "Unai Emery",
+    "entraineur": null,
     "effectif": [
      {
       "nom": "Marco Bizot",
@@ -7525,7 +7519,7 @@
     "fondation": 1905,
     "stade": "Stamford Bridge",
     "couleurs": "Royal Blue / White",
-    "entraineur": "Xabi Alonso",
+    "entraineur": null,
     "effectif": [
      {
       "nom": "Emiliano Martínez",
@@ -7618,12 +7612,6 @@
       "nationalite": "England"
      },
      {
-      "nom": "Morgan Rogers",
-      "poste": "Midfield",
-      "naissance": "2002-07-26",
-      "nationalite": "England"
-     },
-     {
       "nom": "Moisés Caicedo",
       "poste": "Midfield",
       "naissance": "2001-11-02",
@@ -7666,6 +7654,12 @@
       "nationalite": "England"
      },
      {
+      "nom": "Morgan Rogers",
+      "poste": "Offence",
+      "naissance": "2002-07-26",
+      "nationalite": "England"
+     },
+     {
       "nom": "João Pedro",
       "poste": "Offence",
       "naissance": "2001-09-26",
@@ -7705,7 +7699,7 @@
     "fondation": 1878,
     "stade": "Goodison Park",
     "couleurs": "Blue / White",
-    "entraineur": "David Moyes",
+    "entraineur": null,
     "effectif": [
      {
       "nom": "Jordan Pickford",
@@ -7849,7 +7843,7 @@
     "fondation": 1879,
     "stade": "Craven Cottage",
     "couleurs": "White / Black",
-    "entraineur": "Arbeloa",
+    "entraineur": null,
     "effectif": [
      {
       "nom": "Bernd Leno",
@@ -8006,18 +8000,6 @@
       "poste": "Offence",
       "naissance": "2004-03-24",
       "nationalite": "Spain"
-     },
-     {
-      "nom": "Dan Casey",
-      "poste": null,
-      "naissance": "2006-11-18",
-      "nationalite": "England"
-     },
-     {
-      "nom": "Dino Kaiser",
-      "poste": null,
-      "naissance": "2007-02-09",
-      "nationalite": "England"
      }
     ]
    },
@@ -8029,7 +8011,7 @@
     "fondation": 1892,
     "stade": "Anfield",
     "couleurs": "Red / White",
-    "entraineur": "Andoni Iraola",
+    "entraineur": null,
     "effectif": [
      {
       "nom": "Alisson Becker",
@@ -8102,6 +8084,12 @@
       "poste": "Defence",
       "naissance": "2003-07-09",
       "nationalite": "Northern Ireland"
+     },
+     {
+      "nom": "Luke Chambers",
+      "poste": "Defence",
+      "naissance": "2004-06-24",
+      "nationalite": "England"
      },
      {
       "nom": "Giovanni Leoni",
@@ -8194,6 +8182,12 @@
       "nationalite": "Wales"
      },
      {
+      "nom": "Jayden Danns",
+      "poste": "Offence",
+      "naissance": "2006-01-16",
+      "nationalite": "England"
+     },
+     {
       "nom": "Víctor Muñoz",
       "poste": "Offence",
       "naissance": "2003-07-13",
@@ -8203,12 +8197,6 @@
       "nom": "Rio Ngumoha",
       "poste": "Offence",
       "naissance": "2008-08-29",
-      "nationalite": "England"
-     },
-     {
-      "nom": "Joshua Sonni-Lambie",
-      "poste": null,
-      "naissance": "2007-11-16",
       "nationalite": "England"
      }
     ]
@@ -8221,7 +8209,7 @@
     "fondation": 1880,
     "stade": "Etihad Stadium",
     "couleurs": "Sky Blue / White",
-    "entraineur": "Enzo Maresca",
+    "entraineur": null,
     "effectif": [
      {
       "nom": "Géronimo Rulli",
@@ -8296,6 +8284,12 @@
       "nationalite": "Brazil"
      },
      {
+      "nom": "Kaden Braithwaite",
+      "poste": "Defence",
+      "naissance": "2008-03-25",
+      "nationalite": "England"
+     },
+     {
       "nom": "Mateo Kovačić",
       "poste": "Midfield",
       "naissance": "1994-05-06",
@@ -8329,6 +8323,12 @@
       "nom": "Ayyoub Bouaddi",
       "poste": "Midfield",
       "naissance": "2007-10-02",
+      "nationalite": "France"
+     },
+     {
+      "nom": "Floyd Samba",
+      "poste": "Midfield",
+      "naissance": "2009-01-15",
       "nationalite": "France"
      },
      {
@@ -8377,7 +8377,7 @@
     "fondation": 1878,
     "stade": "Old Trafford",
     "couleurs": "Red / White",
-    "entraineur": "Michael Carrick",
+    "entraineur": null,
     "effectif": [
      {
       "nom": "Karl Darlow",
@@ -8552,12 +8552,6 @@
       "poste": "Offence",
       "naissance": "2007-04-14",
       "nationalite": "England"
-     },
-     {
-      "nom": "Daniel Armer",
-      "poste": null,
-      "naissance": "2007-10-22",
-      "nationalite": "England"
      }
     ]
    },
@@ -8569,7 +8563,7 @@
     "fondation": 1881,
     "stade": "St. James' Park",
     "couleurs": "Black / White",
-    "entraineur": "Matthias Jaissle",
+    "entraineur": null,
     "effectif": [
      {
       "nom": "Nick Pope",
@@ -8720,12 +8714,6 @@
       "poste": "Offence",
       "naissance": "2006-03-02",
       "nationalite": "Ivory Coast"
-     },
-     {
-      "nom": "Afner Cá",
-      "poste": null,
-      "naissance": "2007-07-08",
-      "nationalite": "Guinea-Bissau"
      }
     ]
    },
@@ -8737,7 +8725,7 @@
     "fondation": 1879,
     "stade": "Stadium of Light",
     "couleurs": "Red / White",
-    "entraineur": "Regis Le Bris",
+    "entraineur": null,
     "effectif": [
      {
       "nom": "Simon Moore",
@@ -8896,6 +8884,12 @@
       "nationalite": "Ecuador"
      },
      {
+      "nom": "Timur Tuterov",
+      "poste": "Offence",
+      "naissance": "2005-06-11",
+      "nationalite": "Ukraine"
+     },
+     {
       "nom": "Chemsdine Talbi",
       "poste": "Offence",
       "naissance": "2005-05-09",
@@ -8906,18 +8900,6 @@
       "poste": "Offence",
       "naissance": "2005-02-09",
       "nationalite": "Ivory Coast"
-     },
-     {
-      "nom": "Archie Lightfoot",
-      "poste": null,
-      "naissance": "2008-01-01",
-      "nationalite": "England"
-     },
-     {
-      "nom": "Joe Cowan",
-      "poste": null,
-      "naissance": "2008-09-12",
-      "nationalite": "England"
      }
     ]
    },
@@ -9115,7 +9097,7 @@
     "fondation": 1904,
     "stade": "Kingston Communications Stadium",
     "couleurs": "Orange / Black",
-    "entraineur": "Sergej Jakirović",
+    "entraineur": null,
     "effectif": [
      {
       "nom": "Jack Butland",
@@ -9244,6 +9226,12 @@
       "nationalite": "Norway"
      },
      {
+      "nom": "Matt Crooks",
+      "poste": "Midfield",
+      "naissance": "1994-01-20",
+      "nationalite": "England"
+     },
+     {
       "nom": "Óscar Zambrano",
       "poste": "Midfield",
       "naissance": "2004-04-20",
@@ -9319,7 +9307,7 @@
     "fondation": 1904,
     "stade": "Elland Road",
     "couleurs": "White / Blue",
-    "entraineur": "Daniel Farke",
+    "entraineur": null,
     "effectif": [
      {
       "nom": "Alex Cairns",
@@ -9475,7 +9463,7 @@
     "fondation": 1887,
     "stade": "Portman Road Stadium",
     "couleurs": "Blue / White",
-    "entraineur": "Gary O'Neil",
+    "entraineur": null,
     "effectif": [
      {
       "nom": "David Button",
@@ -9655,7 +9643,7 @@
     "fondation": 1865,
     "stade": "The City Ground",
     "couleurs": "Red / White",
-    "entraineur": "Oliver Glasner",
+    "entraineur": null,
     "effectif": [
      {
       "nom": "John",
@@ -9716,6 +9704,12 @@
       "poste": "Defence",
       "naissance": "2003-03-19",
       "nationalite": "Italy"
+     },
+     {
+      "nom": "Ousmane Diomande",
+      "poste": "Defence",
+      "naissance": "2003-12-04",
+      "nationalite": "Ivory Coast"
      },
      {
       "nom": "Murillo",
@@ -9794,12 +9788,6 @@
       "poste": "Offence",
       "naissance": "2001-02-25",
       "nationalite": "Brazil"
-     },
-     {
-      "nom": "Grady McDonnell",
-      "poste": null,
-      "naissance": "2008-02-17",
-      "nationalite": "Ireland"
      }
     ]
    },
@@ -9811,7 +9799,7 @@
     "fondation": 1905,
     "stade": "Selhurst Park",
     "couleurs": "Red / Blue",
-    "entraineur": "Pierre Sage",
+    "entraineur": null,
     "effectif": [
      {
       "nom": "Dean Henderson",
@@ -9928,12 +9916,6 @@
       "nationalite": "England"
      },
      {
-      "nom": "Nathanael Kalembo",
-      "poste": "Midfield",
-      "naissance": "2010-10-28",
-      "nationalite": "England"
-     },
-     {
       "nom": "Jean-Philippe Mateta",
       "poste": "Offence",
       "naissance": "1997-06-28",
@@ -9986,12 +9968,6 @@
       "poste": "Offence",
       "naissance": "2007-03-22",
       "nationalite": "USA"
-     },
-     {
-      "nom": "Charlie Walker-Smith",
-      "poste": null,
-      "naissance": "2007-09-19",
-      "nationalite": "Wales"
      }
     ]
    },
@@ -10003,7 +9979,7 @@
     "fondation": 1898,
     "stade": "The American Express Community Stadium",
     "couleurs": "Blue / White",
-    "entraineur": "Fabian Hürzeler",
+    "entraineur": null,
     "effectif": [
      {
       "nom": "Jason Steele",
@@ -10060,12 +10036,6 @@
       "nationalite": "Netherlands"
      },
      {
-      "nom": "Maxim De Cuyper",
-      "poste": "Defence",
-      "naissance": "2000-12-22",
-      "nationalite": "Belgium"
-     },
-     {
       "nom": "Jaouen Hadjam",
       "poste": "Defence",
       "naissance": "2003-03-26",
@@ -10094,6 +10064,12 @@
       "poste": "Midfield",
       "naissance": "1991-06-15",
       "nationalite": "Germany"
+     },
+     {
+      "nom": "Maxim De Cuyper",
+      "poste": "Midfield",
+      "naissance": "2000-12-22",
+      "nationalite": "Belgium"
      },
      {
       "nom": "Yasin Ayari",
@@ -10195,7 +10171,7 @@
     "fondation": 1889,
     "stade": "Griffin Park",
     "couleurs": "Red / White / Black",
-    "entraineur": "Keith Andrews",
+    "entraineur": null,
     "effectif": [
      {
       "nom": "Ellery Balcombe",
@@ -10381,7 +10357,7 @@
     "fondation": 1890,
     "stade": "Vitality Stadium",
     "couleurs": "Red / Black",
-    "entraineur": "Marco Rose",
+    "entraineur": null,
     "effectif": [
      {
       "nom": "Fraser Forster",
@@ -10561,7 +10537,7 @@
     "fondation": 1883,
     "stade": "Coventry Building Society Arena",
     "couleurs": "Sky Blue / White",
-    "entraineur": "Frank Lampard",
+    "entraineur": null,
     "effectif": [
      {
       "nom": "Daniel Bentley",
