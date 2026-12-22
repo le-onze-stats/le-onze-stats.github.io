@@ -3395,12 +3395,12 @@
    {
     "position": 4,
     "club": 90,
-    "joues": 16,
+    "joues": 17,
     "victoires": 9,
     "nuls": 4,
-    "defaites": 3,
-    "buts_pour": 28,
-    "buts_contre": 23,
+    "defaites": 4,
+    "buts_pour": 29,
+    "buts_contre": 25,
     "points": 31
    },
    {
@@ -3416,6 +3416,17 @@
    },
    {
     "position": 6,
+    "club": 77,
+    "joues": 17,
+    "victoires": 7,
+    "nuls": 6,
+    "defaites": 4,
+    "buts_pour": 28,
+    "buts_contre": 18,
+    "points": 27
+   },
+   {
+    "position": 7,
     "club": 94,
     "joues": 17,
     "victoires": 8,
@@ -3426,7 +3437,7 @@
     "points": 27
    },
    {
-    "position": 7,
+    "position": 8,
     "club": 92,
     "joues": 18,
     "victoires": 8,
@@ -3435,17 +3446,6 @@
     "buts_pour": 28,
     "buts_contre": 37,
     "points": 25
-   },
-   {
-    "position": 8,
-    "club": 77,
-    "joues": 16,
-    "victoires": 6,
-    "nuls": 6,
-    "defaites": 4,
-    "buts_pour": 26,
-    "buts_contre": 17,
-    "points": 24
    },
    {
     "position": 9,
@@ -7027,6 +7027,17 @@
    },
    {
     "position": 7,
+    "club": 58,
+    "joues": 16,
+    "victoires": 6,
+    "nuls": 7,
+    "defaites": 3,
+    "buts_pour": 29,
+    "buts_contre": 23,
+    "points": 25
+   },
+   {
+    "position": 8,
     "club": 67,
     "joues": 16,
     "victoires": 7,
@@ -7037,7 +7048,7 @@
     "points": 25
    },
    {
-    "position": 8,
+    "position": 9,
     "club": 322,
     "joues": 16,
     "victoires": 6,
@@ -7048,18 +7059,18 @@
     "points": 24
    },
    {
-    "position": 9,
+    "position": 10,
     "club": 61,
-    "joues": 15,
+    "joues": 16,
     "victoires": 7,
     "nuls": 2,
-    "defaites": 6,
+    "defaites": 7,
     "buts_pour": 30,
-    "buts_contre": 27,
+    "buts_contre": 29,
     "points": 23
    },
    {
-    "position": 10,
+    "position": 11,
     "club": 1044,
     "joues": 16,
     "victoires": 6,
@@ -7068,17 +7079,6 @@
     "buts_pour": 22,
     "buts_contre": 22,
     "points": 23
-   },
-   {
-    "position": 11,
-    "club": 58,
-    "joues": 15,
-    "victoires": 5,
-    "nuls": 7,
-    "defaites": 3,
-    "buts_pour": 27,
-    "buts_contre": 23,
-    "points": 22
    },
    {
     "position": 12,
