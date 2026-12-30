@@ -6973,27 +6973,38 @@
    {
     "position": 2,
     "club": 65,
-    "joues": 17,
+    "joues": 18,
     "victoires": 10,
-    "nuls": 4,
+    "nuls": 5,
     "defaites": 3,
     "buts_pour": 34,
     "buts_contre": 22,
-    "points": 34
+    "points": 35
    },
    {
     "position": 3,
     "club": 397,
-    "joues": 17,
+    "joues": 18,
     "victoires": 10,
-    "nuls": 3,
+    "nuls": 4,
     "defaites": 4,
-    "buts_pour": 36,
-    "buts_contre": 11,
-    "points": 33
+    "buts_pour": 37,
+    "buts_contre": 12,
+    "points": 34
    },
    {
     "position": 4,
+    "club": 341,
+    "joues": 18,
+    "victoires": 8,
+    "nuls": 6,
+    "defaites": 4,
+    "buts_pour": 27,
+    "buts_contre": 14,
+    "points": 30
+   },
+   {
+    "position": 5,
     "club": 64,
     "joues": 17,
     "victoires": 8,
@@ -7004,7 +7015,7 @@
     "points": 30
    },
    {
-    "position": 5,
+    "position": 6,
     "club": 58,
     "joues": 17,
     "victoires": 7,
@@ -7013,17 +7024,6 @@
     "buts_pour": 31,
     "buts_contre": 23,
     "points": 28
-   },
-   {
-    "position": 6,
-    "club": 341,
-    "joues": 17,
-    "victoires": 7,
-    "nuls": 6,
-    "defaites": 4,
-    "buts_pour": 22,
-    "buts_contre": 14,
-    "points": 27
    },
    {
     "position": 7,
@@ -7049,17 +7049,6 @@
    },
    {
     "position": 9,
-    "club": 322,
-    "joues": 17,
-    "victoires": 6,
-    "nuls": 7,
-    "defaites": 4,
-    "buts_pour": 23,
-    "buts_contre": 17,
-    "points": 25
-   },
-   {
-    "position": 10,
     "club": 67,
     "joues": 17,
     "victoires": 7,
@@ -7070,15 +7059,26 @@
     "points": 25
    },
    {
+    "position": 10,
+    "club": 322,
+    "joues": 18,
+    "victoires": 6,
+    "nuls": 7,
+    "defaites": 5,
+    "buts_pour": 23,
+    "buts_contre": 22,
+    "points": 25
+   },
+   {
     "position": 11,
     "club": 73,
-    "joues": 17,
+    "joues": 18,
     "victoires": 6,
-    "nuls": 5,
+    "nuls": 6,
     "defaites": 6,
-    "buts_pour": 18,
-    "buts_contre": 17,
-    "points": 23
+    "buts_pour": 19,
+    "buts_contre": 18,
+    "points": 24
    },
    {
     "position": 12,
@@ -7093,6 +7093,17 @@
    },
    {
     "position": 13,
+    "club": 62,
+    "joues": 18,
+    "victoires": 4,
+    "nuls": 7,
+    "defaites": 7,
+    "buts_pour": 18,
+    "buts_contre": 25,
+    "points": 19
+   },
+   {
+    "position": 14,
     "club": 351,
     "joues": 17,
     "victoires": 4,
@@ -7100,17 +7111,6 @@
     "defaites": 7,
     "buts_pour": 17,
     "buts_contre": 23,
-    "points": 18
-   },
-   {
-    "position": 14,
-    "club": 62,
-    "joues": 17,
-    "victoires": 4,
-    "nuls": 6,
-    "defaites": 7,
-    "buts_pour": 18,
-    "buts_contre": 25,
     "points": 18
    },
    {
@@ -9302,6 +9302,12 @@
       "poste": "Offence",
       "naissance": "2002-06-01",
       "nationalite": "Algeria"
+     },
+     {
+      "nom": "Ben Robinson",
+      "poste": null,
+      "naissance": "2008-01-18",
+      "nationalite": "England"
      }
     ]
    },
